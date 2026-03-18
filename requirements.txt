@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+google-generativeai
+schedule
+playwright
+python-docx
